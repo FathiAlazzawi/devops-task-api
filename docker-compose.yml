@@ -1,0 +1,11 @@
+services:
+  api:
+    build: .
+    image: devops-task-api:0.1.0
+    container_name: task-api
+    ports:
+      - "3000:3000"
+    environment:
+      APP_ENV: docker
+      APP_VERSION: "0.1.0"
+    restart: unless-stopped

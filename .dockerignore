@@ -1,0 +1,14 @@
+node_modules
+npm-debug.log*
+.git
+.gitignore
+.env
+.env.*
+.vscode
+.idea
+coverage
+tests
+Dockerfile
+docker-compose.yml
+.dockerignore
+README.md
