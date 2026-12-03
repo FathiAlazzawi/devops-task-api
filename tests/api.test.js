@@ -74,3 +74,9 @@ test('DELETE /api/tasks/:id returns 404 for a missing task', async () => {
   const res = await request(app).delete('/api/tasks/42');
   assert.equal(res.status, 404);
 });
+
+test('GET /ready returns ready', async () => {
+  const res = await request(app).get('/ready');
+  assert.equal(res.status, 200);
+  assert.deepEqual(res.body, { status: 'ready' });
+});
