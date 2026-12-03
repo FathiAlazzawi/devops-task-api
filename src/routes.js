@@ -15,6 +15,10 @@ function createRoutes(config, store) {
     res.json({ status: 'ok' });
   });
 
+  router.get('/ready', (_req, res) => {
+    res.json({ status: 'ready' });
+  });
+
   router.get('/api/tasks', (_req, res) => {
     res.json(store.all());
   });
