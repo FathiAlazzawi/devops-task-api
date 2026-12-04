@@ -27,5 +27,5 @@ A small Task API used as a hands-on DevOps portfolio project.
 
 ## Status
 
-Work in progress. CI/CD, Kubernetes, security scanning and monitoring are being added phase by phase.# test
+Work in progress. CI/CD, Kubernetes, security scanning and monitoring are being added phase by phase.
 
