@@ -12,7 +12,7 @@ function createRoutes(config, store) {
   });
 
   router.get('/health', (_req, res) => {
-    res.json({ status: 'broken' });
+    res.json({ status: 'ok' });
   });
 
   router.get('/ready', (_req, res) => {
